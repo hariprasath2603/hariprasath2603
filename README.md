@@ -66,5 +66,9 @@ AI software developer with **4+ years of experience** building scalable **full-s
 - 🎭 Active member of **Tamil Sangam (2016–2020)** – Actor & Organizer  
 
 ---
+## 🧑‍💻 LeetCode Stats  
 
+![LeetCode Stats with Contest](https://leetcard.jacoblin.cool/hariprasath2603?ext=contest)  
+
+---
 ⭐️ *Always open to collaborations on AI, Cloud, and Full-Stack projects!*  
