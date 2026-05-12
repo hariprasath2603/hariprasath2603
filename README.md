@@ -30,7 +30,6 @@ AI software developer with **4+ years of experience** building scalable **full-s
 
 ## 💼 Experience  
 
-- **Developer Intern @ Viskase (Chicago)** – Built interactive dashboards, automated pipelines, and optimized Azure integrations (May–Aug 2025)  
 - **AI Software Engineer @ Coded For Humans (Singapore)** – Deployed **LLMs serverlessly**, reduced infra costs by **90%**, processed media with **FFmpeg + OCR** (Sep 2024–Jan 2025)  
 - **Senior Backend Developer @ EventBeep (India)** – Designed scalable **Next.js + Node.js** platforms, built **recommendation systems with LLMs**, and optimized infra with **AWS/Azure** (Nov 2021–Aug 2024)  
 - **Associate Developer @ IBM (Kyndryl)** – Cloud migrations, MERN portals, and AWS-hosted apps (Sep 2020–Feb 2022)  
